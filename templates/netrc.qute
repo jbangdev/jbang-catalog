@@ -1,0 +1,21 @@
+# JBang-specific netrc entries, merged with ~/.netrc when JBang looks up
+# credentials. Keeping them here keeps ~/.netrc free of keys that other
+# tools may reject. See https://www.jbang.dev/documentation/jbang/latest/configuration.html
+#
+# gh-auth runs `gh auth token`, so no secrets are stored in this file.
+# Run `gh auth login` once before using it.
+
+machine github.com
+    jbang-auth gh-auth
+
+machine raw.github.com
+    jbang-auth gh-auth
+    jbang-auth-host github.com
+
+machine raw.githubusercontent.com
+    jbang-auth gh-auth
+    jbang-auth-host github.com
+
+machine maven.pkg.github.com
+    jbang-auth gh-auth
+    jbang-auth-host github.com

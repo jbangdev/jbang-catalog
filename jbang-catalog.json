@@ -111,6 +111,12 @@
         "{basename}Test.java": "templates/junit.java.qute"
       },
       "description": "Basic template for JUnit tests"
+    },
+    "netrc": {
+      "file-refs": {
+        "{filename}": "templates/netrc.qute"
+      },
+      "description": "Initializes a JBang netrc that uses the GitHub CLI (gh auth token) for github.com, raw.githubusercontent.com and GitHub Packages. No secrets stored.\n\nExample: `jbang init -t netrc@jbangdev ~/.jbang-netrc` (run `gh auth login` first)."
     }
   }
 }
