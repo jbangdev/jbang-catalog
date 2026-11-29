@@ -1,32 +1,14 @@
-// spotless:off
-// http://mvnrepository.com/artifact/dev.jbang/jash
+//usr/bin/env jbang "$0" "$@" ; exit $?
+
 //DEPS dev.jbang:jash:0.0.3
-
-// https://mvnrepository.com/artifact/com.fasterxml.jackson.core/jackson-databind
-//DEPS com.fasterxml.jackson.core:jackson-databind:2.22.1
-
-// https://mvnrepository.com/artifact/info.picocli/picocli
+//DEPS com.fasterxml.jackson.core:jackson-databind:2.23.0
 //DEPS info.picocli:picocli:4.7.7
-
-// https://mvnrepository.com/artifact/eu.maveniverse.maven.plugins/toolbox
-//DEPS eu.maveniverse.maven.plugins:toolbox:0.15.15
-
-// https://mvnrepository.com/artifact/org.apache.maven/maven-plugin-api
+//DEPS eu.maveniverse.maven.plugins:toolbox:0.16.2
 //DEPS org.apache.maven:maven-plugin-api:3.9.16
-
-// https://mvnrepository.com/artifact/org.apache.maven/maven-settings
 //DEPS org.apache.maven:maven-settings:3.9.16
-
-// https://mvnrepository.com/artifact/eu.maveniverse.maven.mima.runtime/standalone-static
-//DEPS eu.maveniverse.maven.mima.runtime:standalone-static:2.4.46
-
-// https://mvnrepository.com/artifact/eu.maveniverse.maven.mima/context
-//DEPS eu.maveniverse.maven.mima:context:2.4.46
-
-// https://mvnrepository.com/artifact
-// /org.slf4j/slf4j-simple
-//DEPS org.slf4j:slf4j-simple:2.0.18
-// spotless:on
+//DEPS eu.maveniverse.maven.mima.runtime:standalone-static:2.4.48
+//DEPS eu.maveniverse.maven.mima:context:2.4.48
+//DEPS org.slf4j:slf4j-simple:2.0.20
 
 import static dev.jbang.jash.Jash.*;
 
@@ -85,7 +67,6 @@ public class deps implements Callable<Integer> {
         // Get dependencies
         String jbang_launch_cmd = System.getenv("JBANG_LAUNCH_CMD");
         jbang_launch_cmd = removeExtension(jbang_launch_cmd);
-        //System.out.println("JBANG_LAUNCH_CMD = " + jbang_launch_cmd);
         try {
             List<String> gavList = new LinkedList<>();
 
